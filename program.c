@@ -14,4 +14,3 @@ else if(b>a&&b>c){
 else{
     printf("%d is the largest number\n",c);
 }
-}
